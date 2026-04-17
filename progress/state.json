@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "started": "2025-04-15",
+    "last_session": "2026-04-16",
+    "total_sessions": 2,
+    "exam_ready": false
+  },
+  "domain_scores": {
+    "domain_1_agentic_architecture": { "attempts": 4, "correct": 4, "pct": 100, "weak_topics": [] },
+    "domain_2_tool_design_mcp": { "attempts": 3, "correct": 3, "pct": 100, "weak_topics": [] },
+    "domain_3_claude_code": { "attempts": 0, "correct": 0, "pct": 0, "weak_topics": [] },
+    "domain_4_prompt_engineering": { "attempts": 0, "correct": 0, "pct": 0, "weak_topics": [] },
+    "domain_5_context_reliability": { "attempts": 4, "correct": 4, "pct": 100, "weak_topics": [] }
+  },
+  "scenario_exposure": {
+    "scenario_1_customer_support": 0,
+    "scenario_2_code_generation": 0,
+    "scenario_3_multi_agent_research": 1,
+    "scenario_4_developer_productivity": 0,
+    "scenario_5_ci_cd": 0,
+    "scenario_6_structured_extraction": 0
+  },
+  "practice_exams": [],
+  "concept_flags": {
+    "stop_reason_control_flow": true,
+    "programmatic_vs_prompt_enforcement": false,
+    "subagent_context_isolation": true,
+    "tool_description_primacy": false,
+    "tool_choice_options": true,
+    "claude_md_hierarchy": false,
+    "claude_rules_glob_patterns": false,
+    "ci_p_flag": false,
+    "message_batches_api": false,
+    "lost_in_middle_effect": true,
+    "hooks_posttooluse": false,
+    "few_shot_vs_instructions": false
+  },
+  "weak_domains": [],
+  "recommended_next": "Domain 2 — Tool Design & MCP Integration (0 attempts): tool descriptions, overlapping tool disambiguation, structured error responses, tool_choice modes"
+}
