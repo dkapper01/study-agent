@@ -41,7 +41,8 @@ What would you like to do?
   3. Give me a hands-on exercise
   4. Run a full practice exam
   5. Quiz me on a specific topic I choose
-  6. Review what I got wrong last session
+  6. Give me a lecture on a concept or use case
+  7. Review what I got wrong last session
 ```
 
 ## Routing Logic
@@ -51,6 +52,7 @@ What would you like to do?
 - "exercise" / "build" / "hands-on" / option 3 → invoke `exercise-agent`
 - "full exam" / "simulate" / option 4 → invoke `exam-sim-agent`
 - "how am I doing" / "my progress" → invoke `progress-agent`
+- "lecture" / "talk me through" / "walkthrough" / "listen" / option 6 → invoke `lecture-agent`
 
 ## After Each Sub-Agent Completes
 Update `progress/state.json` with:
